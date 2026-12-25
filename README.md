@@ -1,5 +1,7 @@
 # Astra
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/astra)
+
 Astra is an OLED-first Omarchy theme built around true black, silver-gray neutrals, and soft celestial accents. Inspired by cosmic diagrams and mythical artifacts, it keeps the desktop minimal while adding subtle color and mystery.
 
 ## Preview
