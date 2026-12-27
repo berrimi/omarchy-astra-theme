@@ -35,3 +35,7 @@ omarchy theme install https://github.com/berrimi/omarchy-astra-theme
 ## Credits
 
 - **Wallpapers upscaled by:** [@OldJobobo](https://github.com/OldJobobo)
+
+---
+
+Licensed under the [MIT License](LICENSE).
